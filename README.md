@@ -1,2 +1,25 @@
-# Selenium-Login-Automation
-A beginner-level Selenium WebDriver automation project developed using Java and TestNG to automate login functionality, validate valid and invalid login scenarios, and demonstrate web element interaction using Selenium locators.
+# Facebook Login Automation using Selenium WebDriver
+
+## Description
+
+This project automates the Facebook Login page using Java, Selenium WebDriver, and TestNG.
+
+## Technologies Used
+
+- Java
+- Selenium WebDriver
+- TestNG
+- Eclipse IDE
+
+## Features
+
+- Browser Launch
+- Facebook Login Automation
+- Data-Driven Testing using TestNG DataProvider
+- Selenium Locators
+- Implicit Wait
+- BeforeMethod and AfterMethod
+
+## Author
+
+Vaishnavi Kadam
